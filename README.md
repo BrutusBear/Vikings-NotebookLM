@@ -1,5 +1,7 @@
 # Caderno Temático: Explorando o Mundo Viking
 
+[Link - NotebookLM](https://notebooklm.google.com/notebook/8a65dddf-879d-4819-86e3-1b178582c3a7)
+
 ## 🎯 Contexto e Objetivos:
 Este projeto documenta a criação de um caderno temático sobre Vikings utilizando o NotebookLM como ferramenta de estudo ativo. O objetivo é demonstrar como a Inteligência Artificial pode atuar como assistente de pesquisa, ajudando a consolidar conhecimento a partir de fontes selecionadas.
 
